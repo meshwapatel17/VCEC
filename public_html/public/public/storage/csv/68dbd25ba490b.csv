@@ -1,0 +1,300 @@
+Sr no.,Expense head,Name,Invoice No.,Amount,Date
+1,Staf Welfare & Refreshment ,Kamlesh,0,34,15-04-2025
+2,Staf Welfare & Refreshment ,Kamlesh,0,34,8/4/2025
+3,Staf Welfare & Refreshment ,Kamlesh,0,37,23-04-2025
+4,Office - Stationery,Gurmeet,0,40,30-04-2025
+5,Staf Welfare & Refreshment ,Kamlesh,0,40,25-04-2025
+6,Staf Welfare & Refreshment ,Kamlesh,0,50,2/4/2025
+7,Staf Welfare & Refreshment ,Kamlesh,0,68,21-04-2025
+8,Staf Welfare & Refreshment ,Kamlesh,0,68,19-04-2025
+9,Staf Welfare & Refreshment ,Kamlesh,0,68,11/4/2025
+10,Staf Welfare & Refreshment ,Kamlesh,0,68,9/4/2025
+11,Staf Welfare & Refreshment ,Kamlesh,0,68,5/4/2025
+12,Staf Welfare & Refreshment ,Kamlesh,0,68,4/4/2025
+13,Staf Welfare & Refreshment ,Kamlesh,0,70,2/4/2025
+14,Staf Welfare & Refreshment ,Kamlesh,0,70,1/4/2025
+15,Staf Welfare & Refreshment ,Kamlesh,0,74,29-04-2025
+16,Staf Welfare & Refreshment ,Kamlesh,0,80,26-04-2025
+17,Staf Welfare & Refreshment ,Kamlesh,0,80,24-04-2025
+18,Staf Welfare & Refreshment ,Kamlesh,0,80,22-04-2025
+19,Staf Welfare & Refreshment ,Kamlesh,0,80,12/4/2025
+20,Staf Welfare & Refreshment ,Kamlesh,0,80,3/4/2025
+21,Staf Welfare & Refreshment ,Kamlesh,0,100,28-04-2025
+22,Staf Welfare & Refreshment ,Kamlesh,0,100,2/4/2025
+23,Ifrastructure & Maintenance,Puran,0,140,4/7/2025
+24,Ifrastructure & Maintenance,XYZ,0,160,4/16/2025
+25,Ifrastructure & Maintenance,XYZ,0,200,4/25/2025
+26,Ifrastructure & Maintenance,Salman,0,200,4/1/2025
+27,Ifrastructure & Maintenance,Nishant,0,205,4/22/2025
+28,Ifrastructure & Maintenance,Alok,0,250,4/28/2025
+29,Invoices,TPPDL,0,250,4/12/2025
+30,Ifrastructure & Maintenance,Salman,0,300,4/4/2025
+31,Ifrastructure & Maintenance,XYZ,0,300,4/3/2025
+32,Staf Welfare & Refreshment ,Kamlesh,0,300,4/3/2025
+33,Ifrastructure & Maintenance,XYZ,0,410,4/7/2025
+34,Ifrastructure & Maintenance,Alok,0,500,4/22/2025
+35,Salary,Kamlesh,0,500,4/4/2025
+36,Ifrastructure & Maintenance,Dilip,0,650,4/1/2025
+37,Salary,Meena,0,700,4/22/2025
+38,Salary,Rubi,0,755,4/25/2025
+39,Salary,S. Sukhvinder singh,0,1000,4/24/2025
+40,Ifrastructure & Maintenance,XYZ,0,1500,4/28/2025
+41,Salary,Dilip,0,1500,4/12/2025
+42,Salary,Daljeet,0,1500,4/3/2025
+43,Salary,Jatin,0,1900,4/8/2025
+44,Salary,Jaspreet kaur,0,2000,4/26/2025
+45,Salary,Manish,0,2400,4/7/2025
+46,Ifrastructure & Maintenance,XYZ,0,2770,4/1/2025
+47,Salary,Puran,0,3000,4/16/2025
+48,Ifrastructure & Maintenance,Gurusahib,0,3600,4/8/2025
+49,Ifrastructure & Maintenance,XYZ,0,3834,4/8/2025
+50,Ifrastructure & Maintenance,Sumit,0,4680,4/4/2025
+51,Salary,Meena,0,5000,4/12/2025
+52,Invoices,Newspaper bill,0,6200,4/30/2025
+53,Ifrastructure & Maintenance,XYZ,0,6454,4/12/2025
+54,Office - Stationery,Gurmeet,0,7000,4/12/2025
+55,Office - Stationery,Gurmeet,0,7300,4/7/2025
+56,Ifrastructure & Maintenance,XYZ,0,8000,4/12/2025
+57,Invoices,TPPDL Electricity bill ,0,10000,4/8/2025
+58,Staf Welfare & Refreshment ,Kamlesh,0,35,5/12/2025
+59,Staf Welfare & Refreshment ,Kamlesh,0,35,5/14/2025
+60,Staf Welfare & Refreshment ,Kamlesh,0,35,5/27/2025
+61,Staf Welfare & Refreshment ,Kamlesh,0,40,5/26/2025
+62,Staf Welfare & Refreshment ,Kamlesh,0,40,5/27/2025
+63,Staf Welfare & Refreshment ,Kamlesh,0,55,5/13/2025
+64,Ifrastructure & Maintenance,XYZ,0,60,5/9/2025
+65,Staf Welfare & Refreshment ,Kamlesh,0,68,5/1/2025
+66,Staf Welfare & Refreshment ,Kamlesh,0,70,5/2/2025
+67,Staf Welfare & Refreshment ,Kamlesh,0,70,5/5/2025
+68,Staf Welfare & Refreshment ,Kamlesh,0,70,5/15/2025
+69,Staf Welfare & Refreshment ,Kamlesh,0,70,5/16/2025
+70,Staf Welfare & Refreshment ,Kamlesh,0,80,5/3/2025
+71,Staf Welfare & Refreshment ,Kamlesh,0,80,5/7/2025
+72,Staf Welfare & Refreshment ,Kamlesh,0,94,5/24/2025
+73,Staf Welfare & Refreshment ,XYZ,0,120,23-05-2025
+74,Ifrastructure & Maintenance,XYZ,0,130,8/5/2025
+75,Staf Welfare & Refreshment ,XYZ,0,137,6/5/2025
+76,Staf Welfare & Refreshment ,XYZ,0,140,9/5/2025
+77,Ifrastructure & Maintenance,XYZ,0,160,1/5/2025
+78,Office - Stationery,XYZ,0,200,6/5/2025
+79,Staf Welfare & Refreshment ,XYZ,0,216,10/5/2025
+80,Office - Stationery,XYZ,0,220,5/5/2025
+81,Petrol,XYZ,0,280,23-05-2025
+82,Petrol,XYZ,0,284,15-05-2025
+83,Petrol,XYZ,0,300,6/5/2025
+84,Advertisment,Denyu,0,360,13-05-2025
+85,Ifrastructure & Maintenance,XYZ,0,400,16-05-2025
+86,Office - Stationery,XYZ,0,650,27-05-2025
+87,Invoices,Newspaper bill,0,754,16-05-2025
+88,Ifrastructure & Maintenance,XYZ,0,791,1/5/2025
+89,Labour,XYZ,0,800,9/5/2025
+90,Ifrastructure & Maintenance,XYZ,0,1000,3/5/2025
+91,Labour,XYZ,0,1200,8/5/2025
+92,Ifrastructure & Maintenance,XYZ,0,1400,16-05-2025
+93,Salary,Dilip,0,1500,27-05-2025
+94,Office - Stationery,XYZ,0,1800,3/5/2025
+95,Salary,Puran,0,3000,13-05-2025
+96,Ifrastructure & Maintenance,XYZ,0,3500,23-05-2025
+97,Cultural / Events / Functions,Tent House,0,4000,27-05-2025
+98,Salary,Meena,0,4200,9/5/2025
+99,Salary,Jaspreet Kaur,0,5000,9/5/2025
+100,Salary,Rubi,0,5000,9/5/2025
+101,Salary,Jatin,0,5000,23-05-2025
+102,Salary,Anchal,0,6070,16-05-2025
+103,Salary,Daljeet Kaur,0,7000,9/5/2025
+104,Salary,Manish,0,7200,6/5/2025
+105,Salary,Kamlesh,0,7300,8/5/2025
+106,Salary,Sneha,0,8438,7/5/2025
+107,Salary,Sukhvinder Singh,0,10000,9/5/2025
+108,Ifrastructure & Maintenance,XYZ,0,35,6/8/2025
+109,Staf Welfare & Refreshment ,Kamlesh,0,40,6/11/2025
+110,Staf Welfare & Refreshment ,Kamlesh,0,35,6/28/2025
+111,Staf Welfare & Refreshment ,XYZ,0,85,27-06-2025
+112,Ifrastructure & Maintenance,XYZ,0,100,28-06-2025
+113,Staf Welfare & Refreshment ,XYZ,0,155,30-06-2025
+114,Staf Welfare & Refreshment ,XYZ,0,200,11/6/2025
+115,Ifrastructure & Maintenance,Puran,0,200,30-06-2025
+116,Petrol,XYZ,0,500,2/6/2025
+117,Staf Welfare & Refreshment ,XYZ,0,865,10/6/2025
+118,Office - Stationery,Gurmeet Singh,0,1000,11/6/2025
+119,Cultural / Events / Functions,Halwai,0,4500,2/6/2025
+120,Cultural / Events / Functions,Nanak Sar & Gurdwara Bheta,0,6200,2/6/2025
+121,Salary,Kamlesh,0,7300,11/6/2025
+122,Salary,Kanchan,0,9000,28-06-2025
+123,Invoices,TPPDL Electricity bill ,0,9350,2/6/2025
+124,Salary,Sukvinder Singh,0,10000,11/6/2025
+125,Staf Welfare & Refreshment ,Kamlesh,0,10,7/28/2025
+126,Staf Welfare & Refreshment ,Kamlesh,0,35,7/4/2025
+127,Staf Welfare & Refreshment ,Kamlesh,0,35,7/10/2025
+128,Staf Welfare & Refreshment ,Kamlesh,0,35,7/14/2025
+129,Staf Welfare & Refreshment ,Kamlesh,0,35,7/22/2025
+130,Staf Welfare & Refreshment ,Kamlesh,0,35,7/22/2025
+131,Staf Welfare & Refreshment ,Kamlesh,0,35,7/24/2025
+132,Staf Welfare & Refreshment ,Kamlesh,0,35,7/26/2025
+133,Staf Welfare & Refreshment ,Kamlesh,0,35,7/29/2025
+134,Staf Welfare & Refreshment ,Kamlesh,0,40,7/13/2025
+135,Staf Welfare & Refreshment ,Kamlesh,0,40,7/17/2025
+136,Staf Welfare & Refreshment ,Kamlesh,0,45,7/11/2025
+137,Staf Welfare & Refreshment ,Kamlesh,0,45,7/21/2025
+138,Staf Welfare & Refreshment ,Kamlesh,0,45,7/23/2025
+139,Staf Welfare & Refreshment ,Kamlesh,0,50,7/1/2025
+140,Staf Welfare & Refreshment ,Kamlesh,0,51,7/3/2025
+141,Staf Welfare & Refreshment ,Kamlesh,0,70,7/7/2025
+142,Staf Welfare & Refreshment ,Kamlesh,0,70,7/8/2025
+143,Staf Welfare & Refreshment ,Kamlesh,0,70,7/9/2025
+144,Staf Welfare & Refreshment ,Kamlesh,0,70,7/16/2025
+145,Staf Welfare & Refreshment ,Kamlesh,0,70,7/18/2025
+146,Staf Welfare & Refreshment ,Kamlesh,0,70,7/25/2025
+147,Staf Welfare & Refreshment ,Kamlesh,0,75,7/31/2025
+148,Staf Welfare & Refreshment ,Kamlesh,0,80,7/28/2025
+149,Staf Welfare & Refreshment ,Kamlesh,0,85,7/30/2025
+150,Staf Welfare & Refreshment ,Kamlesh,0,95,7/2/2025
+151,Staf Welfare & Refreshment ,Sushma,0,269,7/22/2025
+152,Staf Welfare & Refreshment ,XYZ,0,280,7/25/2025
+153,Office - Stationery,Gurmeet,0,371,7/17/2025
+154,Office - Stationery,Gurmeet,0,500,7/17/2025
+155,Staf Welfare & Refreshment ,Kamlesh,0,520,7/5/2025
+156,Office - Stationery,Gurmeet,0,550,7/9/2025
+157,Office - Stationery,Gurmeet,0,550,7/16/2025
+158,Staf Welfare & Refreshment ,XYZ,0,925,7/5/2025
+159,Ifrastructure & Maintenance,XYZ,0,996,7/3/2025
+160,Newspaper bill,XYZ,0,998,7/28/2025
+161,Salary,Meena,0,1000,7/23/2025
+162,Ifrastructure & Maintenance,XYZ,0,1050,7/1/2025
+163,Ifrastructure & Maintenance,XYZ,0,1100,7/9/2025
+164,Staf Welfare & Refreshment ,XYZ,0,1200,7/11/2025
+165,Staf Welfare & Refreshment ,XYZ,0,1250,7/13/2025
+166,Ifrastructure & Maintenance,XYZ,0,1300,7/7/2025
+167,Salary,Dilip,0,1500,7/10/2025
+168,Salary,Dilip,0,1500,7/24/2025
+169,Ifrastructure & Maintenance,Deepak,0,1800,7/30/2025
+170,Office - Stationery,XYZ,0,3000,7/11/2025
+171,Salary,Puran,0,3000,7/13/2025
+172,Salary,Puran,0,3000,7/24/2025
+173,Staf Welfare & Refreshment ,shakti,0,3260,7/29/2025
+174,Salary,Rubi,0,5000,7/14/2025
+175,Salary,Jaspreet kaur,0,5000,7/24/2025
+176,Salary,Rubi,0,5000,7/24/2025
+177,Society Expenses,Jasmel Kaur,0,5000,7/24/2025
+178,Salary,Meena ,0,5800,7/9/2025
+179,Salary,Meena,0,6000,7/24/2025
+180,Salary,Neha,0,6500,7/24/2025
+181,Salary,Daljeet,0,7000,7/3/2025
+182,Salary,Anchal,0,7000,7/8/2025
+183,Salary,Kamlesh,0,7300,7/8/2025
+184,Salary,Kamlesh,0,7300,7/24/2025
+185,Salary,Manish,0,8000,7/10/2025
+186,Salary,Manish,0,8000,7/24/2025
+187,Salary,Taranjeet kaur,0,9000,7/24/2025
+188,Salary,Kanchan,0,9000,7/31/2025
+189,Electricity bill ,N D P L,0,11520,7/4/2025
+190,Salary,Sukhdeep kaur,0,18000,7/11/2025
+191,Salary,Gurmeet Singh,0,26000,7/24/2025
+192,Staf Welfare & Refreshment ,XYZ,0,20,8/13/2025
+193,Staf Welfare & Refreshment ,Kamlesh,0,35,8/7/2025
+194,Staf Welfare & Refreshment ,Kamlesh,0,35,8/14/2025
+195,Staf Welfare & Refreshment ,Kamlesh,0,40,8/23/2025
+196,Staf Welfare & Refreshment ,Kamlesh,0,41,8/19/2025
+197,Staf Welfare & Refreshment ,Kamlesh,0,49,8/13/2025
+198,Staf Welfare & Refreshment ,Kamlesh,0,70,8/8/2025
+199,Staf Welfare & Refreshment ,Kamlesh,0,70,8/11/2025
+200,Staf Welfare & Refreshment ,Kamlesh,0,70,8/12/2025
+201,Staf Welfare & Refreshment ,Kamlesh,0,70,8/18/2025
+202,Staf Welfare & Refreshment ,Kamlesh,0,70,8/20/2025
+203,Staf Welfare & Refreshment ,Kamlesh,0,70,8/21/2025
+204,Staf Welfare & Refreshment ,Kamlesh,0,70,8/23/2025
+205,Staf Welfare & Refreshment ,Kamlesh,0,70,8/25/2025
+206,Staf Welfare & Refreshment ,Kamlesh,0,70,8/26/2025
+207,Staf Welfare & Refreshment ,Kamlesh,0,70,8/28/2025
+208,Staf Welfare & Refreshment ,Kamlesh,0,80,8/2/2025
+209,Staf Welfare & Refreshment ,Kamlesh,0,80,8/4/2025
+210,Staf Welfare & Refreshment ,Kamlesh,0,80,8/22/2025
+211,Staf Welfare & Refreshment ,Kamlesh,0,80,8/23/2025
+212,Staf Welfare & Refreshment ,Kamlesh,0,85,8/30/2025
+213,Staf Welfare & Refreshment ,Kamlesh,0,90,8/6/2025
+214,Staf Welfare & Refreshment ,Kamlesh,0,90,8/27/2025
+215,Staf Welfare & Refreshment ,Kamlesh,0,100,8/29/2025
+216,Staf Welfare & Refreshment ,Kamlesh,0,146,8/13/2025
+217,Office - Stationery,Gurmeet,0,180,8/21/2025
+218,Ifrastructure & Maintenance,Ravinder plumber,0,200,8/6/2025
+219,Ifrastructure & Maintenance,Puran,0,200,8/26/2025
+220,Office - Stationery,Gurmeet,0,280,8/6/2025
+221,Office - Stationery,Gurmeet,0,400,8/13/2025
+222,Office - Stationery,Gurmeet,0,500,8/13/2025
+223,Office - Stationery,Gurmeet,0,600,8/4/2025
+224,Newspaper bill,XYZ,0,776,8/27/2025
+225,Ifrastructure & Maintenance,XYZ,0,800,8/6/2025
+226,Staf Welfare & Refreshment ,Kamlesh,0,910,8/6/2025
+227,Ifrastructure & Maintenance,XYZ,0,950,8/25/2025
+228,Ifrastructure & Maintenance,XYZ,0,1130,8/30/2025
+229,Staf Welfare & Refreshment ,XYZ,0,1180,8/2/2025
+230,Staf Welfare & Refreshment ,XYZ,0,1210,8/13/2025
+231,Salary,Dilip,0,1500,8/20/2025
+232,Office - Stationery,Gurmeet,0,1970,8/23/2025
+233,Salary,Puran,0,3000,8/8/2025
+234,Ifrastructure & Maintenance,XYZ,0,3600,8/30/2025
+235,Invoices,Hathway Internet,0,3900,8/11/2025
+236,Salary,Rubi,0,5000,8/6/2025
+237,Salary,Jaspreet kaur,0,5000,8/6/2025
+238,Salary,Jatin,0,5000,8/8/2025
+239,Salary,Meena,0,5600,8/6/2025
+240,Salary,Anchal,0,7000,8/6/2025
+241,Salary,Daljeet,0,7000,8/7/2025
+242,Salary,Kamlesh,0,7300,8/6/2025
+243,Salary,Manish,0,8000,8/4/2025
+244,Salary,Sukhdeep kaur,0,9000,8/8/2025
+245,Salary,S.Sukhvinder singh,0,10000,8/8/2025
+246,Invoices,N D P L Electricity bill ,0,11460,8/29/2025
+247,Invoices,N D P L Electricity bill ,0,24120,8/11/2025
+258,Ifrastructure & Maintenance,XYZ,0,20,9/11/2025
+259,Staf Welfare & Refreshment ,Kamlesh,0,20,9/22/2025
+249,Staf Welfare & Refreshment ,Kamlesh,0,70,9/2/2025
+250,Staf Welfare & Refreshment ,Kamlesh,0,70,9/3/2025
+251,Staf Welfare & Refreshment ,Kamlesh,0,70,9/6/2025
+252,Staf Welfare & Refreshment ,Kamlesh,0,70,9/8/2025
+254,Staf Welfare & Refreshment ,Kamlesh,0,70,9/10/2025
+255,Staf Welfare & Refreshment ,Kamlesh,0,70,9/11/2025
+256,Staf Welfare & Refreshment ,Kamlesh,0,70,9/12/2025
+257,Staf Welfare & Refreshment ,Kamlesh,0,70,9/15/2025
+248,Staf Welfare & Refreshment ,Kamlesh,0,80,9/1/2025
+253,Staf Welfare & Refreshment ,Kamlesh,0,80,9/9/2025
+260,Ifrastructure & Maintenance,XYZ,0,100,9/17/2025
+289,Staf welfare & Refreshment,kamlesh,0,105,9/17/2025
+291,Staf welfare & Refreshment,kamlesh,0,105,9/18/2025
+295,Staf welfare & Refreshment,kamlesh,0,105,9/20/2025
+296,Staf welfare & Refreshment,kamlesh,0,105,9/22/2025
+299,Staf welfare & Refreshment,kamlesh,0,105,9/23/2025
+264,Staf welfare & Refreshment,kamlesh,0,140,9/4/2025
+261,Staf welfare & Refreshment,XYZ,0,170,9/2/2025
+279,Ifratructure & Maintenance,XYZ,0,200,9/10/2025
+294,Office Stationery,Gurmeet,0,200,9/19/2025
+263,Ifratructure & Maintenance,Prabhash painter,0,250,9/3/2025
+274,Ifratructure & Maintenance,XYZ,0,284,9/9/2025
+297,Staf welfare & Refreshment,XYZ,0,290,9/22/2025
+284,Office Stationery,Gurmeet,0,500,9/12/2025
+275,Ifratructure & Maintenance,XYZ,0,815,9/9/2025
+285,Ifratructure & Maintenance,XYZ,0,900,9/12/2025
+283,Office Stationery,Gurmeet,0,1000,9/11/2025
+262,Ifratructure & Maintenance,XYZ,0,1500,9/2/2025
+273,Office Stationery,Gurmeet,0,1500,9/9/2025
+290,Salary,Dilip,0,1500,9/17/2025
+298,Society Expenses,XYZ,0,1500,9/22/2025
+293,Office Stationery,Gurmeet,0,2000,9/19/2025
+265,Staf welfare & Refreshment,XYZ,0,2150,9/4/2025
+288,Office Stationery,Gurmeet,0,2478,9/15/2025
+282,Salary,Puran,0,3000,9/11/2025
+292,Staf welfare & Refreshment,S. Sukhvinder singh,0,3600,9/19/2025
+281,Office Stationery,Gurmeet,0,3800,9/10/2025
+287,Ifratructure & Maintenance,XYZ,0,4500,9/15/2025
+267,Salary,Jaspreet kaur,0,5000,9/8/2025
+276,Salary,Rubi,0,5000,9/9/2025
+280,Salary,Meena,0,5000,9/10/2025
+271,Salary,Meena,0,5600,9/8/2025
+269,Salary,Anchal,0,7000,9/8/2025
+270,Salary,Daljeet,0,7000,9/8/2025
+286,Staf welfare & Refreshment,XYZ,0,7000,9/15/2025
+266,Salary,kamlesh,0,7300,9/8/2025
+268,Salary,Manish,0,8000,9/8/2025
+272,Salary,Sukhdeep kaur,0,9000,9/8/2025
+278,Salary,Jatin,0,9000,9/10/2025
+277,Salary,S. Sukhvinder singh,0,10000,9/9/2025

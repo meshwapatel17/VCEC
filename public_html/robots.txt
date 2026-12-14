@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Index:
+
+User-agent: Baiduspider
+Allow: /Index
+Disallow: /visitors_count
+Disallow: /newsletter 
